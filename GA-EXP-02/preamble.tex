@@ -1,0 +1,60 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+\definecolor{verde}{HTML}{1B5E20}
+\definecolor{verdeclaro}{HTML}{E8F5E9}
+\definecolor{gris}{HTML}{4A4A4A}
+
+\hypersetup{colorlinks=true,linkcolor=verde,urlcolor=verde}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\textcolor{gris}{ISR-401 · Paralelo B}}
+\fancyhead[R]{\footnotesize\textcolor{gris}{GA-EXP-02 · Evaluación de pares}}
+\fancyfoot[C]{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\newcommand{\nivel}[1]{\textbf{\textcolor{verde}{#1}}}
+\newcommand{\campo}[2]{\textbf{#1:} #2\\[2pt]}
+\newcommand{\rotulo}[1]{\textbf{\textcolor{verde}{#1}}}
+
+\newcommand{\encabezado}[3]{%
+  \begin{center}
+    {\large\bfseries Informe de evaluación de pares}\\[2pt]
+    {\normalsize Exposición GA-EXP-02 · Ingeniería de Requerimientos (ISR-401)}\\[6pt]
+    {\Large\bfseries #1}\\[3pt]
+    {\normalsize #2}\\[2pt]
+    {\footnotesize\textcolor{gris}{#3}}
+  \end{center}
+  {\color{verde}\rule{\textwidth}{1pt}}
+  \vspace{2pt}
+}
+
+\newcommand{\calculonota}[8]{%
+  \begin{center}
+    \small
+    $\text{Nota}=\dfrac{10(#1)+20(#2)+15(#3)+20(#4)+25(#5)+10(#6)}{4}\times\dfrac{10}{100}
+    =\dfrac{#7}{4}\times 0{,}1=#8$
+  \end{center}
+}
