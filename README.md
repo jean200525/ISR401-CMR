@@ -12,9 +12,9 @@ Computación, Universidad Técnica Estatal de Quevedo.
 
 | Equipo evaluado | Tema | Nota sugerida |
 |---|---|---|
-| CNRV | Herramientas automatizadas de apoyo a la IR (ChatGPT y Jira) | 6,4 |
+| CNRV | Herramientas automatizadas de apoyo a la IR (ChatGPT y Jira) | 8,0 |
 | Arteaga, Paca y Sánchez | Técnicas de elicitación y herramientas (Visual Paradigm y Figma Make) | 8,0 |
-| Gilges y Rivera | Comparación y demostración práctica de ReqView y Gemini | 7,8 |
+| Gilges y Rivera | Comparación y demostración práctica de ReqView y Gemini | 8,0 |
 
 ## Contenido
 
